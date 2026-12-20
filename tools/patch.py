@@ -183,5 +183,10 @@ rep('className:`press flex w-full items-center justify-between gap-4 rounded-2xl
 rep('B.jsx(`span`,{className:`shrink-0 font-semibold underline underline-offset-4`,children:l>=2?`Duo sélectionné`:`Composer mon duo`})',
     'B.jsx(`span`,{style:{marginLeft:`2rem`},className:`shrink-0 whitespace-nowrap font-semibold underline underline-offset-4`,children:l>=2?`Duo sélectionné`:`Composer mon duo`})')
 
+
+# ---------------------------------------------------------------- cart title: keep "(n tapis)" on one line
+rep('B.jsxs(`span`,{className:`font-body text-[15px] font-medium text-[#64505A] tnum`,children:[`(`,r.qty,` tapis)`]})',
+    'B.jsxs(`span`,{className:`font-body whitespace-nowrap text-[15px] font-medium text-[#64505A] tnum`,children:[`(`,r.qty,` tapis)`]})')
+
 open(dst, 'w', encoding='utf-8').write(s)
 print('OK', len(s))
