@@ -172,5 +172,16 @@ rep('children:[B.jsx(`h2`,{className:`font-display text-balance text-[clamp(1.9r
 rep('children:B.jsxs(`a`,{href:`#`,className:`group inline-flex items-center gap-1 transition-colors hover:text-white`,children:[e,B.jsx(l2,{className:`size-4 opacity-60 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5`,"aria-hidden":!0})]})},e))',
     'children:SOC[e]?B.jsxs(`a`,{href:SOC[e],target:`_blank`,rel:`noopener`,className:`group inline-flex items-center gap-1 transition-colors hover:text-white`,children:[e,B.jsx(l2,{className:`size-4 opacity-60 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5`,"aria-hidden":!0})]}):B.jsxs(`span`,{className:`inline-flex items-center gap-1 text-[#C7B3BB]`,children:[e,B.jsx(`span`,{className:`opacity-60`,children:`· bientôt`})]})},e))')
 
+
+# ---------------------------------------------------------------- narrow phones / large text: let size buttons and duo box wrap
+rep('className:`press-sm relative flex flex-col items-start rounded-2xl bg-white px-4 py-3 text-left`',
+    'className:`press-sm relative flex flex-col items-start rounded-2xl bg-white px-3.5 py-3 text-left`')
+rep('B.jsxs(`span`,{className:`relative flex w-full items-baseline justify-between gap-2`,children:[B.jsx(`span`,{className:`text-[15px] font-semibold`,children:a.name}),B.jsx(`span`,{className:`text-[15px] font-semibold tnum`,',
+    'B.jsxs(`span`,{className:`relative flex w-full flex-wrap items-baseline justify-between gap-x-2`,children:[B.jsx(`span`,{className:`text-[15px] font-semibold`,children:a.name}),B.jsx(`span`,{className:`whitespace-nowrap text-[15px] font-semibold tnum`,')
+rep('className:`press flex w-full items-center justify-between gap-4 rounded-2xl border border-dashed',
+    'className:`press flex w-full flex-wrap items-center justify-between gap-x-3 gap-y-2 rounded-2xl border border-dashed')
+rep('B.jsx(`span`,{className:`shrink-0 font-semibold underline underline-offset-4`,children:l>=2?`Duo sélectionné`:`Composer mon duo`})',
+    'B.jsx(`span`,{style:{marginLeft:`2rem`},className:`shrink-0 whitespace-nowrap font-semibold underline underline-offset-4`,children:l>=2?`Duo sélectionné`:`Composer mon duo`})')
+
 open(dst, 'w', encoding='utf-8').write(s)
 print('OK', len(s))
