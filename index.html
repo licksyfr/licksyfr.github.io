@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Licksy — Bientôt disponible</title>
+<meta name="description" content="Licksy, le tapis de léchage en silicone pour chiens et chats. La boutique ouvre bientôt.">
+<meta name="theme-color" content="#2A1A22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232A1A22'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23FFF3EE'%3El%3C/text%3E%3Ccircle cx='32' cy='14' r='5' fill='%23CF2F4E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fraunces:opsz,wght,SOFT@9..144,400..600,100&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2A1A22;--soft:#6B5762;--paper:#FFFDFB;--cream:#FFF3EE;--accent:#CF2F4E;
+  --rose:#F4A7B9;--jaune:#F7C948;--menthe:#8FD3B6;--ciel:#8ECAE6;--taupe:#B5A89F;
+  --ease:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  min-height:100vh;min-height:100svh;display:flex;flex-direction:column;
+  background:var(--paper);color:var(--ink);
+  font:400 17px/1.6 'Figtree',ui-sans-serif,system-ui,-apple-system,sans-serif;
+  -webkit-font-smoothing:antialiased;overflow-x:clip;
+}
+.display{font-family:'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 100;font-weight:560;letter-spacing:-.022em}
+
+header{
+  padding:max(22px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) 0 max(24px,env(safe-area-inset-left));
+}
+.wrap{width:100%;max-width:1180px;margin:0 auto}
+.logo{display:inline-flex;align-items:baseline;font-size:30px;line-height:1;color:var(--ink);text-decoration:none}
+.logo .i{position:relative;display:inline-block}
+.logo .dot{position:absolute;top:.19em;left:calc(55% - .08em);width:.16em;height:.165em;border-radius:50%/44% 44% 56% 56%;background:var(--accent)}
+
+main{flex:1;display:flex;align-items:center;padding:40px max(24px,env(safe-area-inset-right)) 56px max(24px,env(safe-area-inset-left))}
+.grid{display:grid;gap:48px;align-items:center}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:72px}}
+
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--soft)}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(207,47,78,.45);animation:pulse 2.4s var(--ease) infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(207,47,78,.45)}70%{box-shadow:0 0 0 12px rgba(207,47,78,0)}100%{box-shadow:0 0 0 0 rgba(207,47,78,0)}}
+
+h1{margin-top:18px;font-size:clamp(2.6rem,1.6rem + 4vw,4.6rem);line-height:1.02;text-wrap:balance}
+h1 em{font-style:italic;font-weight:480}
+.lead{margin-top:22px;max-width:44ch;font-size:clamp(17px,16px + .3vw,19px);color:#4E3C45;text-wrap:pretty}
+
+.contact{margin-top:34px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 24px;border-radius:999px;background:var(--ink);color:var(--cream);font-weight:600;font-size:16px;text-decoration:none;transition:transform .16s var(--ease),background-color .2s}
+.btn:hover{background:#3A2630}.btn:active{transform:scale(.97)}
+.btn svg{width:18px;height:18px}
+.mail{font-size:15px;color:var(--soft)}
+.mail b{color:var(--ink);font-weight:600;user-select:all}
+
+.swatches{margin-top:40px;display:flex;align-items:center;gap:10px}
+.swatches span{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 -2px 0 rgba(42,26,34,.14),inset 0 2px 0 rgba(255,255,255,.5)}
+.swatches small{margin-left:6px;font-size:14px;color:var(--soft)}
+
+/* Illustration */
+.stage{position:relative;aspect-ratio:1;width:min(100%,520px);justify-self:center;border-radius:40px;background:#FCE3EA;display:grid;place-items:center;overflow:hidden;transition:background-color .9s ease}
+.stage::after{content:"";position:absolute;inset:auto 14% 9% 14%;height:9%;border-radius:50%;background:radial-gradient(closest-side,rgba(42,26,34,.22),rgba(42,26,34,0));filter:blur(6px)}
+.mat{position:relative;z-index:1;width:72%;height:auto;animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(-1deg)}}
+.mat .base{transition:fill .9s ease}
+.mat .zone{transition:fill .9s ease}
+
+footer{padding:0 max(24px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left))}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;border-top:1px solid rgba(42,26,34,.1);padding-top:20px;font-size:14px;color:var(--soft)}
+
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+::selection{background:var(--rose);color:var(--ink)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo display" href="./" aria-label="Licksy">
+      <span aria-hidden="true">l</span><span class="i" aria-hidden="true">ı<span class="dot"></span></span><span aria-hidden="true">cksy</span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap grid">
+    <section>
+      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Ouverture prochaine</p>
+      <h1 class="display">Le calme, <em>bientôt</em> à petits coups de langue.</h1>
+      <p class="lead">Licksy prépare sa boutique : un tapis de léchage en silicone pour chiens et chats, en huit coloris et deux tailles. Encore un peu de patience.</p>
+
+      <div class="contact">
+        <a class="btn" href="mailto:contact.licksy@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.99 5.73a2 2 0 0 1-2.02 0L2 7"/></svg>
+          Nous écrire
+        </a>
+        <p class="mail"><b>contact.licksy@gmail.com</b></p>
+      </div>
+
+      <div class="swatches" aria-hidden="true">
+        <span style="background:#E8B98F"></span>
+        <span style="background:#2E2A2B"></span>
+        <span style="background:#6E9FD1"></span>
+        <span style="background:#5E6166"></span>
+        <span style="background:#86BFA0"></span>
+        <span style="background:#C9CCCF"></span>
+        <span style="background:#F4A7B9"></span>
+        <span style="background:#F7C948"></span>
+        <small>8 coloris</small>
+      </div>
+    </section>
+
+    <div class="stage" id="stage" aria-hidden="true">
+      <svg class="mat" viewBox="0 0 400 412">
+        <defs>
+          <pattern id="ec" width="28" height="24" patternUnits="userSpaceOnUse"><path d="M2 12 Q14 -1 26 12 M-12 24 Q0 11 12 24 M16 24 Q28 11 40 24" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/></pattern>
+          <pattern id="pi" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="6.5" cy="6.5" r="3.3" fill="#fff" fill-opacity=".5"/></pattern>
+          <pattern id="al" width="22" height="19" patternUnits="userSpaceOnUse"><polygon points="11,1 20,6 20,15 11,19 2,15 2,6" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2.4"/></pattern>
+          <pattern id="os" width="44" height="34" patternUnits="userSpaceOnUse"><g transform="translate(14 11) rotate(-18)" fill="#fff" fill-opacity=".5"><rect x="-8" y="-2.6" width="16" height="5.2" rx="2.6"/><circle cx="-8.4" cy="-2.6" r="3.2"/><circle cx="-8.4" cy="2.6" r="3.2"/><circle cx="8.4" cy="-2.6" r="3.2"/><circle cx="8.4" cy="2.6" r="3.2"/></g></pattern>
+          <mask id="hole"><rect x="-20" y="-20" width="440" height="452" fill="#fff"/><circle cx="200" cy="23" r="7.5" fill="#000"/></mask>
+        </defs>
+        <g mask="url(#hole)">
+          <rect x="8" y="17" width="384" height="384" rx="42" fill="#2A1A22" opacity=".18"/>
+          <rect class="base" id="base" x="8" y="8" width="384" height="384" rx="42" fill="#F4A7B9"/>
+          <rect x="11" y="11" width="378" height="378" rx="39" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2"/>
+          <g id="zones">
+            <rect class="zone" x="26" y="38" width="168" height="162" rx="16" fill="#E68FA4"/>
+            <rect x="26" y="38" width="168" height="162" rx="16" fill="url(#ec)"/>
+            <rect class="zone" x="206" y="38" width="168" height="162" rx="16" fill="#E68FA4"/>
+            <rect x="206" y="38" width="168" height="162" rx="16" fill="url(#os)"/>
+            <rect class="zone" x="26" y="212" width="168" height="162" rx="16" fill="#E68FA4"/>
+            <rect x="26" y="212" width="168" height="162" rx="16" fill="url(#al)"/>
+            <rect class="zone" x="206" y="212" width="168" height="162" rx="16" fill="#E68FA4"/>
+            <rect x="206" y="212" width="168" height="162" rx="16" fill="url(#pi)"/>
+          </g>
+          <circle class="base" cx="200" cy="206" r="31" fill="#F4A7B9" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+          <g fill="#fff" fill-opacity=".75">
+            <ellipse cx="200" cy="214" rx="12.5" ry="9.5"/>
+            <ellipse cx="185" cy="201" rx="4.3" ry="5.6" transform="rotate(-22 185 201)"/>
+            <ellipse cx="194.5" cy="193" rx="4.4" ry="5.9" transform="rotate(-8 194.5 193)"/>
+            <ellipse cx="205.5" cy="193" rx="4.4" ry="5.9" transform="rotate(8 205.5 193)"/>
+            <ellipse cx="215" cy="201" rx="4.3" ry="5.6" transform="rotate(22 215 201)"/>
+          </g>
+          <circle cx="200" cy="23" r="10.5" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2.5"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>© 2026 Licksy</p>
+    <p>Boutique en préparation · France</p>
+  </div>
+</footer>
+
+<script>
+{
+  // Fait défiler doucement les coloris du tapis (désactivé si l'utilisateur réduit les animations).
+  const colors=[
+    ["#F4A7B9","#E68FA4","#FCE3EA"],
+    ["#F7C948","#E4B232","#FDF1CC"],
+    ["#86BFA0","#6FA98A","#DDEFE5"],
+    ["#6E9FD1","#5888BB","#DDE9F5"],
+    ["#E8B98F","#D6A276","#F8EADC"],
+    ["#C9CCCF","#B2B6BA","#EEEFF0"]
+  ];
+  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const stage=document.getElementById("stage");
+  const bases=document.querySelectorAll(".mat .base");
+  const zones=document.querySelectorAll(".mat .zone");
+  let i=0;
+  if(!reduce){
+    setInterval(()=>{
+      i=(i+1)%colors.length;
+      const [b,z,bg]=colors[i];
+      bases.forEach(e=>e.setAttribute("fill",b));
+      zones.forEach(e=>e.setAttribute("fill",z));
+      stage.style.backgroundColor=bg;
+    },3200);
+  }
+}
+</script>
+</body>
+</html>
