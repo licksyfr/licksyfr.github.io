@@ -188,5 +188,12 @@ rep('B.jsx(`span`,{className:`shrink-0 font-semibold underline underline-offset-
 rep('B.jsxs(`span`,{className:`font-body text-[15px] font-medium text-[#64505A] tnum`,children:[`(`,r.qty,` tapis)`]})',
     'B.jsxs(`span`,{className:`font-body whitespace-nowrap text-[15px] font-medium text-[#64505A] tnum`,children:[`(`,r.qty,` tapis)`]})')
 
+
+# ---------------------------------------------------------------- cart on narrow screens: wrap "Retirer", keep space before close button
+rep('B.jsxs(`div`,{className:`mt-auto flex items-center justify-between gap-2 pt-3`,children:[B.jsx(p8,{value:t,onChange:t=>n(e,t),size:`sm`',
+    'B.jsxs(`div`,{className:`mt-auto flex flex-wrap items-center justify-between gap-x-2 gap-y-1 pt-3`,children:[B.jsx(p8,{value:t,onChange:t=>n(e,t),size:`sm`')
+rep('B.jsxs(`div`,{className:`flex items-center justify-between px-5 pb-4 pt-5 sm:px-6`,children:[B.jsxs(`h2`,{id:`cart-title`',
+    'B.jsxs(`div`,{className:`flex items-center justify-between gap-3 px-5 pb-4 pt-5 sm:px-6`,children:[B.jsxs(`h2`,{id:`cart-title`')
+
 open(dst, 'w', encoding='utf-8').write(s)
 print('OK', len(s))
