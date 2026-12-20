@@ -161,5 +161,16 @@ rep('{id:`avis`,label:`Avis`},', '')
 rep('B.jsx(dx,{}),', '')
 rep(',[`Avis clients`,`#avis`]', '')
 
+
+# ---------------------------------------------------------------- newsletter hidden until it really works
+# Set NL to !0 once a real e-mail service is connected.
+rep('u3=2990,d3=0,', 'NL=!1,SOC={Instagram:``,TikTok:``,Pinterest:``},u3=2990,d3=0,')
+rep('children:[B.jsx(`h2`,{className:`font-display text-balance text-[clamp(1.9rem,1.4rem+1.6vw,2.75rem)] leading-[1.06]`,children:`Une recette de saison par mois. Rien de plus.`}),B.jsxs(`form`,{onSubmit:s,',
+    'children:[NL&&B.jsx(`h2`,{className:`font-display text-balance text-[clamp(1.9rem,1.4rem+1.6vw,2.75rem)] leading-[1.06]`,children:`Une recette de saison par mois. Rien de plus.`}),NL&&B.jsxs(`form`,{onSubmit:s,')
+
+# ---------------------------------------------------------------- social links: inactive until a real URL is set in SOC
+rep('children:B.jsxs(`a`,{href:`#`,className:`group inline-flex items-center gap-1 transition-colors hover:text-white`,children:[e,B.jsx(l2,{className:`size-4 opacity-60 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5`,"aria-hidden":!0})]})},e))',
+    'children:SOC[e]?B.jsxs(`a`,{href:SOC[e],target:`_blank`,rel:`noopener`,className:`group inline-flex items-center gap-1 transition-colors hover:text-white`,children:[e,B.jsx(l2,{className:`size-4 opacity-60 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5`,"aria-hidden":!0})]}):B.jsxs(`span`,{className:`inline-flex items-center gap-1 text-[#C7B3BB]`,children:[e,B.jsx(`span`,{className:`opacity-60`,children:`· bientôt`})]})},e))')
+
 open(dst, 'w', encoding='utf-8').write(s)
 print('OK', len(s))
