@@ -195,5 +195,10 @@ rep('B.jsxs(`div`,{className:`mt-auto flex items-center justify-between gap-2 pt
 rep('B.jsxs(`div`,{className:`flex items-center justify-between px-5 pb-4 pt-5 sm:px-6`,children:[B.jsxs(`h2`,{id:`cart-title`',
     'B.jsxs(`div`,{className:`flex items-center justify-between gap-3 px-5 pb-4 pt-5 sm:px-6`,children:[B.jsxs(`h2`,{id:`cart-title`')
 
+
+# ---------------------------------------------------------------- Shopify option values like "Grand (20 × 20 cm)": ignore the bracketed part when matching
+rep('var ib=e=>String(e).normalize(`NFD`).replace(/[\\u0300-\\u036f]/g,``).toLowerCase().trim();',
+    'var ib=e=>String(e).normalize(`NFD`).replace(/[\\u0300-\\u036f]/g,``).replace(/\\(.*?\\)/g,``).replace(/\\s+/g,` `).toLowerCase().trim();')
+
 open(dst, 'w', encoding='utf-8').write(s)
 print('OK', len(s))
